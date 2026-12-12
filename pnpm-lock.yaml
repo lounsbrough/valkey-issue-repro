@@ -20,20 +20,17 @@ packages:
   '@protobufjs/base64@1.1.2':
     resolution: {integrity: sha512-AZkcAA5vnN/v4PDqKyMR5lx7hZttPDgClv83E//FMNhR2TMcLUhfRUBHCmSl0oi9zMgDDqRUJkSxO3wm85+XLg==}
 
-  '@protobufjs/codegen@2.0.4':
-    resolution: {integrity: sha512-YyFaikqM5sH0ziFZCN3xDC7zeGaB/d0IUb9CATugHWbd1FRFwWwt4ld4OYMPWu5a3Xe01mGAULCdqhMlPl29Jg==}
+  '@protobufjs/codegen@2.0.5':
+    resolution: {integrity: sha512-zgXFLzW3Ap33e6d0Wlj4MGIm6Ce8O89n/apUaGNB/jx+hw+ruWEp7EwGUshdLKVRCxZW12fp9r40E1mQrf/34g==}
 
-  '@protobufjs/eventemitter@1.1.0':
-    resolution: {integrity: sha512-j9ednRT81vYJ9OfVuXG6ERSTdEL1xVsNgqpkxMsbIabzSo3goCjDIveeGv5d03om39ML71RdmrGNjG5SReBP/Q==}
+  '@protobufjs/eventemitter@1.1.1':
+    resolution: {integrity: sha512-vW1GmwMZNnL+gMRaovlh9yZX74kc+TTU3FObkkurpMaRtBfLP3ldjS9KQWlwZgraRE0+dheEEoAxdzcJQ8eXZg==}
 
-  '@protobufjs/fetch@1.1.0':
-    resolution: {integrity: sha512-lljVXpqXebpsijW71PZaCYeIcE5on1w5DlQy5WH6GLbFryLUrBD4932W/E2BSpfRJWseIL4v/KPgBFxDOIdKpQ==}
+  '@protobufjs/fetch@1.1.1':
+    resolution: {integrity: sha512-GpptLrs57adMSuHi3VNj0mAF8dwh36LMaYF6XyJ6JMWlVsc+t42tm1HSEDmOs3A8fC9yyeisgLhsTVQokOZ0zw==}
 
   '@protobufjs/float@1.0.2':
     resolution: {integrity: sha512-Ddb+kVXlXst9d+R9PfTIxh1EdNkgoRe5tOX6t01f1lYWOvJnSPDBlG241QLzcyPdoNTsblLUdujGSE4RzrTZGQ==}
-
-  '@protobufjs/inquire@1.1.0':
-    resolution: {integrity: sha512-kdSefcPdruJiFMVSbn801t4vFK7KB/5gd2fYvrxhuJYg8ILrmn9SKSX2tZdV6V+ksulWqS7aXjBcRXl3wHoD9Q==}
 
   '@protobufjs/path@1.1.2':
     resolution: {integrity: sha512-6JOcJ5Tm08dOHAbdR3GrvP+yUUfkjG5ePsHYczMFLq3ZmMkAD98cDgcT2iA1lJ9NVwFd4tH/iSSoe44YWkltEA==}
@@ -41,8 +38,8 @@ packages:
   '@protobufjs/pool@1.1.0':
     resolution: {integrity: sha512-0kELaGSIDBKvcgS4zkjz1PeddatrjYcmMWOlAuAPwAeccUrPHdUqo/J6LiymHHEiJT5NrF1UVwxY14f+fy4WQw==}
 
-  '@protobufjs/utf8@1.1.0':
-    resolution: {integrity: sha512-Vvn3zZrhQZkkBE8LSuW3em98c0FwgO4nxzv6OdSxPKJIEKY2bGbHn+mhGIPerzI4twdxaP8/0+06HBpwf345Lw==}
+  '@protobufjs/utf8@1.1.2':
+    resolution: {integrity: sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==}
 
   '@types/node@22.10.2':
     resolution: {integrity: sha512-Xxr6BBRCAOQixvonOye19wnzyDiUtTeqldOOmj3CkeblonbccA12PFwlufvRdrpjXxqnmUaeiU5EOA+7s5diUQ==}
@@ -58,6 +55,7 @@ packages:
     resolution: {integrity: sha512-PK3dZRHEpLhmpTt6IEHHxc/QXtbAGX8jcOt7ajVPlX1BewLKMvW+eRjo/SnZAW1XKJzoC2S77uxKieeP1xnXOQ==}
     cpu: [arm64]
     os: [linux]
+    deprecated: This package will be replaced by @valkey/valkey-glide-linux-arm64-gnu in v2.0
     bundledDependencies:
       - glide-rs
 
@@ -65,6 +63,7 @@ packages:
     resolution: {integrity: sha512-DtsXmIpTcl4V0X7GzSLm8Gss5joLNOKbIhks1v+xi4FoZLdZhyUf3aFc9dy70xsvlShfB9ed+1X1/RZJGKpjAA==}
     cpu: [arm64]
     os: [linux]
+    deprecated: This package will be replaced by @valkey/valkey-glide-linux-arm64-musl in v2.0
     bundledDependencies:
       - glide-rs
 
@@ -72,6 +71,7 @@ packages:
     resolution: {integrity: sha512-WqbmbFlKHfxM32oW9Myd+8bkK0L7y800/S30GLHWat6BeeWz3MYpeyN/acB1cyvqDFtoC1B8ieTXjrdKT2xFXA==}
     cpu: [x64]
     os: [linux]
+    deprecated: This package will be replaced by @valkey/valkey-glide-linux-x64-musl in v2.0
     bundledDependencies:
       - glide-rs
 
@@ -79,6 +79,7 @@ packages:
     resolution: {integrity: sha512-iV/phS7DmuhaKurRnLpd8A5KieHD6Hz1JFQwvcv84n89LTAgumRpwkEaKflo+ryC5pgCfZ4/r4xF7J/pie5Zlw==}
     cpu: [x64]
     os: [linux]
+    deprecated: This package will be replaced by @valkey/valkey-glide-linux-x64-gnu in v2.0
     bundledDependencies:
       - glide-rs
 
@@ -92,6 +93,9 @@ packages:
   long@5.2.3:
     resolution: {integrity: sha512-lcHwpNoggQTObv5apGNCTdJrO69eHOZMi4BNC+rTLER8iHAqGrUVeLh/irVIM7zTw2bOXA8T6uNPeujwOLg/2Q==}
 
+  long@5.3.2:
+    resolution: {integrity: sha512-mNAgZ1GmyNhD7AuqnTG3/VQ26o760+ZYBPKjPvugO8+nLbYfX6TVpJPseBvopbdY+qpZ/lKUnmEc1LeZYS3QAA==}
+
   minimist@1.2.8:
     resolution: {integrity: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==}
 
@@ -100,8 +104,8 @@ packages:
     engines: {node: '>=0.10.0'}
     hasBin: true
 
-  protobufjs@7.4.0:
-    resolution: {integrity: sha512-mRUWCc3KUU4w1jU8sGxICXH/gNS94DvI1gxqDvBzhj1JpcsimQkYiOJfwsPUykUI5ZaspFbSgmBLER8IrQ3tqw==}
+  protobufjs@7.6.6:
+    resolution: {integrity: sha512-dYDWdjSl5RNb7SgPxGQcRU+GtvP7s2fpkrY0r432PcOIaZ0/rBcxEZnQN67iJhFuQiVw754JDoPruPCNdGsbjg==}
     engines: {node: '>=12.0.0'}
 
   undici-types@6.20.0:
@@ -115,22 +119,18 @@ snapshots:
   '@protobufjs/base64@1.1.2':
     optional: true
 
-  '@protobufjs/codegen@2.0.4':
+  '@protobufjs/codegen@2.0.5':
     optional: true
 
-  '@protobufjs/eventemitter@1.1.0':
+  '@protobufjs/eventemitter@1.1.1':
     optional: true
 
-  '@protobufjs/fetch@1.1.0':
+  '@protobufjs/fetch@1.1.1':
     dependencies:
       '@protobufjs/aspromise': 1.1.2
-      '@protobufjs/inquire': 1.1.0
     optional: true
 
   '@protobufjs/float@1.0.2':
-    optional: true
-
-  '@protobufjs/inquire@1.1.0':
     optional: true
 
   '@protobufjs/path@1.1.2':
@@ -139,7 +139,7 @@ snapshots:
   '@protobufjs/pool@1.1.0':
     optional: true
 
-  '@protobufjs/utf8@1.1.0':
+  '@protobufjs/utf8@1.1.2':
     optional: true
 
   '@types/node@22.10.2':
@@ -151,35 +151,35 @@ snapshots:
     dependencies:
       long: 5.2.3
       npmignore: 0.3.1
-      protobufjs: 7.4.0
+      protobufjs: 7.6.6
     optional: true
 
   '@valkey/valkey-glide-linux-arm64@1.2.0':
     dependencies:
       long: 5.2.3
       npmignore: 0.3.1
-      protobufjs: 7.4.0
+      protobufjs: 7.6.6
     optional: true
 
   '@valkey/valkey-glide-linux-musl-arm64@1.2.0':
     dependencies:
       long: 5.2.3
       npmignore: 0.3.1
-      protobufjs: 7.4.0
+      protobufjs: 7.6.6
     optional: true
 
   '@valkey/valkey-glide-linux-musl-x64@1.2.0':
     dependencies:
       long: 5.2.3
       npmignore: 0.3.1
-      protobufjs: 7.4.0
+      protobufjs: 7.6.6
     optional: true
 
   '@valkey/valkey-glide-linux-x64@1.2.0':
     dependencies:
       long: 5.2.3
       npmignore: 0.3.1
-      protobufjs: 7.4.0
+      protobufjs: 7.6.6
     optional: true
 
   '@valkey/valkey-glide@1.2.0':
@@ -197,6 +197,9 @@ snapshots:
   long@5.2.3:
     optional: true
 
+  long@5.3.2:
+    optional: true
+
   minimist@1.2.8:
     optional: true
 
@@ -205,20 +208,19 @@ snapshots:
       minimist: 1.2.8
     optional: true
 
-  protobufjs@7.4.0:
+  protobufjs@7.6.6:
     dependencies:
       '@protobufjs/aspromise': 1.1.2
       '@protobufjs/base64': 1.1.2
-      '@protobufjs/codegen': 2.0.4
-      '@protobufjs/eventemitter': 1.1.0
-      '@protobufjs/fetch': 1.1.0
+      '@protobufjs/codegen': 2.0.5
+      '@protobufjs/eventemitter': 1.1.1
+      '@protobufjs/fetch': 1.1.1
       '@protobufjs/float': 1.0.2
-      '@protobufjs/inquire': 1.1.0
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
-      '@protobufjs/utf8': 1.1.0
+      '@protobufjs/utf8': 1.1.2
       '@types/node': 22.10.2
-      long: 5.2.3
+      long: 5.3.2
     optional: true
 
   undici-types@6.20.0:
